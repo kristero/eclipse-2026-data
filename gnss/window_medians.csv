@@ -1,0 +1,4 @@
+window,minutes_from_max,east_shift_m,north_shift_m,horizontal_shift_m,reported_accuracy_m,empirical_scatter_m,gps_satellites,median_cn0_dbhz,pdop,relative_vtec_proxy_tecu
+Pre-totality baseline,-50 to -20,-0.117,-0.009,1.145,2.5,0.982,9.0,35.1,1.864,0.0
+Near totality,-5 to 5,0.759,0.843,1.391,2.5,0.882,8.0,34.35,3.678,9.451
+Recovery,20 to 45,0.69,2.819,3.595,2.5,1.343,8.0,34.65,2.361,4.046

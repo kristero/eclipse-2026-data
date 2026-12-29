@@ -1,0 +1,36 @@
+{
+ "power_law_fan": {
+  "k": 0.82984080265322,
+  "axis_pa_deg": 176.8514285605745,
+  "k_err": 0.1125357361409522,
+  "axis_err_deg": 2.461396639041493
+ },
+ "virtual_focus": {
+  "distance_from_sun_centre_rsun": 0.7280965399470359,
+  "axis_pa_deg": 176.2272856254883,
+  "distance_err_rsun": 0.056604095853869676,
+  "axis_err_deg": 2.1889069891439368
+ },
+ "dipole": {
+  "axis_pa_deg": 173.15568904631803
+ },
+ "fit_to_binned_tilts": {
+  "k": 0.8426156395757699,
+  "k_err": 0.16657597023282705,
+  "axis_pa": 177.43909738765774,
+  "axis_err": 3.7480919528319667,
+  "chi2": 6.780085489574633,
+  "dof": 11,
+  "dipole_axis": 173.25422999261238,
+  "dipole_chi2": 9.763844787262144,
+  "dipole_dof": 12,
+  "radial_chi2": 45.86528631642671,
+  "radial_dof": 13,
+  "bootstrap_k": 0.82984080265322,
+  "bootstrap_k_err": 0.1125357361409522,
+  "focus_d_rsun": 0.7280965399470359,
+  "focus_d_err": 0.056604095853869676,
+  "focus_axis": 176.2272856254883,
+  "source": "fan_fit.json binned tilts (6-deg bins, r_ref 1.38-1.54)"
+ }
+}
